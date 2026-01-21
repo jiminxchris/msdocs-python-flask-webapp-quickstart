@@ -1,0 +1,4 @@
+{
+  "appService.defaultWebAppToDeploy": "/subscriptions/b850d62a-25fe-4d3a-9697-ea40449528a9/resourceGroups/appsvc_linux_koreacentral_basic/providers/Microsoft.Web/sites/postgres-app",
+  "appService.deploySubpath": "."
+}
